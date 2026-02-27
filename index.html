@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>👻</title>
+
+<style>
+body{
+    background:black;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+h1{
+    margin-top:120px;
+    font-size:40px;
+}
+
+#laik{
+    position:absolute;
+    padding:15px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    background:#00ffcc;
+    cursor:pointer;
+    transition:0.1s;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Bastian te veo vro 👻</h1>
+
+<button id="laik">LAIK 👍</button>
+
+<script>
+const btn = document.getElementById("laik");
+
+// posición inicial
+btn.style.left = "50%";
+btn.style.top = "60%";
+
+btn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 120);
+    const y = Math.random() * (window.innerHeight - 60);
+
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+});
+
+btn.addEventListener("click", () => {
+    document.body.innerHTML =
+        "<h1 style='margin-top:200px'>gracias por laik 😎</h1>";
+});
+</script>
+
+</body>
+</html>
